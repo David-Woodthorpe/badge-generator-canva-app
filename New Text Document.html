@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Badge Generator</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+  <script type="module" src="app.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    input, button {
+      margin-top: 10px;
+      padding: 8px;
+      width: 100%;
+    }
+    button {
+      background: #005eb8;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #003f7d;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Leadership Badge Generator</h2>
+
+  <label>Upload CSV of participants:</label>
+  <input type="file" id="csvInput" accept=".csv" />
+
+  <label>Base attendance form URL:</label>
+  <input type="text" id="baseUrl" placeholder="https://example.com/attendance" />
+
+  <button id="generateBtn">Generate Badges</button>
+
+  <p id="status"></p>
+</body>
+</html>

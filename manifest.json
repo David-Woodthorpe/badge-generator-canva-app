@@ -1,0 +1,7 @@
+{
+  "name": "Leadership Badge Generator",
+  "version": "1.0.0",
+  "description": "Generate A4 sheets of business-card-sized name badges with personalised QR codes.",
+  "permissions": ["design:read", "design:write"],
+  "entrypoint": "index.html"
+}
